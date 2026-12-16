@@ -1,0 +1,16 @@
+{
+  "name": "buzzy",
+  "owner": {
+    "name": "MoolAI"
+  },
+  "metadata": {
+    "description": "Buzzy for Buzzable hosts, from MoolAI."
+  },
+  "plugins": [
+    {
+      "name": "buzzy",
+      "source": "./plugins/buzzy",
+      "description": "Buzzy, the AI growth partner for Buzzable hosts: create and grow communities and events, post, price tickets, with every outward action approved by the host."
+    }
+  ]
+}

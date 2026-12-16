@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "buzzy": {
+      "type": "http",
+      "url": "${BUZZY_GATEWAY_URL:-https://buzzy-uat.moolai.ai/mcp}"
+    }
+  }
+}
